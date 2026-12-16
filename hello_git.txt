@@ -1,3 +1,5 @@
 İlk commit için örnek dosya
 
 İkinci bir satır ekledim
+
+Bu satır pull request çalışması için eklendi.
